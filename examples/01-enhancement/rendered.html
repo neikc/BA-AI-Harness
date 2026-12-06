@@ -1,0 +1,14 @@
+<div style="font-family:Calibri,sans-serif;font-size:11pt">
+  <div><b style="color:rgb(12, 136, 42)">AC#1: Display the Undo selection action</b></div>
+  <div><b>Given</b></div>
+  <ul><li>The user is viewing a work item.</li></ul>
+  <div><b>Then</b></div>
+  <ul><li>Display "Undo selection" when the item is Selected and has not been claimed by another user.</li></ul>
+  <div><b style="color:rgb(12, 136, 42)">AC#2: Undo selection</b></div>
+  <div><b>Given</b></div>
+  <ul><li>The work item is eligible for Undo selection.</li></ul>
+  <div><b>When</b></div>
+  <ul><li>The user selects "Undo selection".</li></ul>
+  <div><b>Then</b></div>
+  <ul><li>Return the item to Available.</li><li>Display the updated status using the existing status display behavior.</li><li>If the item is no longer eligible at submission, reject the action and display an error.</li></ul>
+</div>
